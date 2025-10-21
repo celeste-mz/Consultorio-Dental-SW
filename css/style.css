@@ -1,0 +1,177 @@
+.logo{
+    height: 80px;
+    width: auto;
+}
+
+.navbar-nav .nav-link{
+    color:rgb(48, 48, 130); ;
+}
+
+.navbar-nav .nav-link:hover{
+    color:aqua;
+  }
+
+.navbar-nav .nav-item .nav-link.active{
+    color:aqua;
+  }
+
+nav div button{
+    margin-top: 0px;
+    margin-left: 20px;
+    padding: 10px 20px;
+    border-radius: 50px;
+    background-color: rgb(48, 48, 130);
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.inicio{
+    height: 100vh;
+    width: auto;
+    background-image: url('../Images/Inicio1.jpg');
+    background-size: cover;
+}
+
+.inicio-titulo h1{
+    color: rgb(48, 48, 130);
+    font-family:sans-serif;
+    font-size: 70px;
+    font-weight: 800;
+    margin-block-end: 40px;
+}
+
+.inicio h6{
+    color:rgb(48, 48, 130);
+}
+
+.inicio-titulo{
+    margin-left: 100px;
+    margin-top: 150px;
+}
+
+.request{
+    display: flex;
+    margin-left: 100px;
+}
+
+.request button{
+    margin-top: 0px;
+    padding: 10px 20px;
+    border-radius: 50px;
+    background-color: rgb(48, 48, 130);
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.services img{
+    width: 150px;    
+    height: 150px; 
+    object-fit: cover;
+}
+
+.services{
+    margin-top: 30px;
+}
+
+.our-practice{
+    margin-top: 50px;
+    padding-left: 150px;
+    background-color: #EAF2F7;
+    display: flex;
+}
+
+body{
+    font-family:monospace;
+    font-size: large;
+}
+
+.practice1{
+    display: flex;
+    align-items: center;
+}
+
+.practice2{
+    display: flex;
+    align-items: center;
+}
+
+.icono1, .icono2, .icono3{
+    padding: 10px;
+    margin: 15px;
+    border-radius: 50%;
+    background-color: aqua;
+    color:white;
+}
+
+.practice-image img{
+    width: 530px;    
+    height: 600px; 
+    object-fit: cover;
+    border-radius: 0 0 250px 250px;
+    position: relative;
+    top: -60px;
+    left: 150px;
+}
+
+.our-practice button{
+    padding: 0;
+    border-radius: 50px;
+    width: 300px;
+    background-color: rgb(48, 48, 130);
+    border: none;
+    cursor: pointer;
+    position: relative;
+    bottom: 0;
+    text-align: left;
+    left: -250px;
+    display: flex;
+    align-items: center;
+} 
+
+.professionals img{
+    width: 150px;    
+    height: 150px; 
+    object-fit: cover;
+    object-position: 50% 20%;
+}
+
+.professionals button{
+    margin-top: 0px;
+    padding: 10px 20px;
+    border-radius: 50px;
+    background-color: rgb(48, 48, 130);
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+body h2{
+    font-weight: bold;
+    color: rgb(48, 48, 130);
+}
+
+body h6{
+    color: aqua;
+}
+
+body h4{
+    font-weight: bold;
+    color: rgb(48, 48, 130);
+}
+
+.cards img{
+    width: 150px;
+    height: 150px;
+    position: relative;
+    left: 140px;
+}
+
+.cards{
+    background-color: #EAF2F7;
+}
+
+.cards h5{
+    color:rgb(48, 48, 130);
+}
